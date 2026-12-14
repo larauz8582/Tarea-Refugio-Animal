@@ -5,93 +5,138 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Listado de casos de rescate registrados">
     <title>Casos Registrados | Refugio Animal</title>
+
+    <!-- UI Kit: Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
     <!-- Encabezado -->
     <header>
-        <h1>Refugio Animal — UTM</h1>
-        <p>Listado de Casos Registrados</p>
+        <div class="container">
+            <h1 class="display-5"><i class="bi bi-heart-pulse"></i> Refugio Animal — UTM</h1>
+            <p class="lead">Listado de Casos Registrados</p>
+        </div>
     </header>
 
-    <!-- Navegación común -->
-    <nav>
-        <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="reportar.html">Reportar Rescate</a></li>
-            <li><a href="rescates.html">Casos Registrados</a></li>
-        </ul>
+    <!-- Navegación responsiva -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">🐾 Inicio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navegacion">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navegacion">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="reportar.html">Reportar Rescate</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="rescates.html">Casos Registrados</a></li>
+                </ul>
+            </div>
+        </div>
     </nav>
 
     <!-- Contenido principal -->
-    <main>
+    <main class="container my-4">
         <section>
-            <h2>Casos de Rescate</h2>
-            <p>Total de casos registrados: 2</p>
+            <h2 class="text-primary mb-4"><i class="bi bi-table"></i> Casos de Rescate</h2>
+            <p class="lead text-muted mb-4">Total de casos registrados: <span class="badge bg-primary fs-6">2</span></p>
 
-            <table>
-                <thead>
-                    <tr>
-                        <th>ID</th>
-                        <th>Nombre</th>
-                        <th>Especie</th>
-                        <th>Fecha</th>
-                        <th>Ubicación</th>
-                        <th>Estado</th>
-                        <th>Urgencia</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>1</td>
-                        <td>Manchitas</td>
-                        <td>Perro</td>
-                        <td>2026-10-25</td>
-                        <td>Quito — Av. de los Shyris</td>
-                        <td>Activo</td>
-                        <td>Alta</td>
-                    </tr>
-                    <tr>
-                        <td>2</td>
-                        <td>Luna</td>
-                        <td>Gato</td>
-                        <td>2026-11-01</td>
-                        <td>Quito — Sector Solanda</td>
-                        <td>Activo</td>
-                        <td>Media</td>
-                    </tr>
-                </tbody>
-            </table>
+            <!-- Tabla responsiva -->
+            <div class="table-responsive mb-5 shadow-sm rounded border">
+                <table class="table table-striped table-hover mb-0">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>ID</th>
+                            <th>Nombre</th>
+                            <th>Especie</th>
+                            <th>Fecha</th>
+                            <th>Ubicación</th>
+                            <th>Estado</th>
+                            <th>Urgencia</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>1</strong></td>
+                            <td>Manchitas</td>
+                            <td>🐶 Perro</td>
+                            <td>2026-10-25</td>
+                            <td>Quito — Av. de los Shyris</td>
+                            <td><span class="badge bg-success">Activo</span></td>
+                            <td><span class="badge bg-danger">Alta</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>2</strong></td>
+                            <td>Luna</td>
+                            <td>🐱 Gato</td>
+                            <td>2026-11-01</td>
+                            <td>Quito — Sector Solanda</td>
+                            <td><span class="badge bg-success">Activo</span></td>
+                            <td><span class="badge bg-warning text-dark">Media</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </section>
 
         <section>
-            <h3>Detalle de Expedientes</h3>
+            <h3 class="mb-4"><i class="bi bi-folder2-open"></i> Detalle de Expedientes</h3>
 
-            <article>
-                <h4>ID 1 — Manchitas (Perro)</h4>
-                <ul>
-                    <li><strong>Raza:</strong> Mestizo</li>
-                    <li><strong>Tamaño:</strong> Mediano</li>
-                    <li><strong>Descripción:</strong> Encontrado con lesión en pata delantera. Recibió atención veterinaria.</li>
-                    <li><strong>Responsable:</strong> Voluntario asignado</li>
-                </ul>
-            </article>
+            <div class="row g-4">
+                <!-- Expediente 1 -->
+                <div class="col-md-6">
+                    <article class="card h-100 shadow-sm border-primary">
+                        <div class="card-header bg-primary text-white">
+                            <h5 class="card-title mb-0">ID 1 — Manchitas</h5>
+                            <p class="card-subtitle mb-0 small">Perro ·  2026-10-25</p>
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-unstyled mb-0">
+                                <li class="py-2 border-bottom"><strong><i class="bi bi-tag me-2"></i>Raza:</strong> Mestizo</li>
+                                <li class="py-2 border-bottom"><strong><i class="bi bi-aspect-ratio me-2"></i>Tamaño:</strong> Mediano</li>
+                                <li class="py-2 border-bottom"><strong><i class="bi bi-clipboard-text me-2"></i>Descripción:</strong> Encontrado con lesión en pata delantera. Recibió atención veterinaria.</li>
+                                <li class="py-2"><strong><i class="bi bi-person-badge me-2"></i>Responsable:</strong> Voluntario asignado</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
 
-            <article>
-                <h4>ID 2 — Luna (Gato)</h4>
-                <ul>
-                    <li><strong>Pelaje:</strong> Blanco y negro</li>
-                    <li><strong>Nivel de independencia:</strong> 3/5</li>
-                    <li><strong>Descripción:</strong> Desnutrida pero estable. En recuperación.</li>
-                    <li><strong>Responsable:</strong> Veterinaria asignada</li>
-                </ul>
-            </article>
+                <!-- Expediente 2 -->
+                <div class="col-md-6">
+                    <article class="card h-100 shadow-sm border-success">
+                        <div class="card-header bg-success text-white">
+                            <h5 class="card-title mb-0">ID 2 — Luna</h5>
+                            <p class="card-subtitle mb-0 small">Gato ·  2026-11-01</p>
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-unstyled mb-0">
+                                <li class="py-2 border-bottom"><strong><i class="bi bi-palette me-2"></i>Pelaje:</strong> Blanco y negro</li>
+                                <li class="py-2 border-bottom"><strong><i class="bi bi-star-half me-2"></i>Independencia:</strong> 3/5</li>
+                                <li class="py-2 border-bottom"><strong><i class="bi bi-clipboard-text me-2"></i>Descripción:</strong> Desnutrida pero estable. En recuperación.</li>
+                                <li class="py-2"><strong><i class="bi bi-person-badge me-2"></i>Responsable:</strong> Veterinaria asignada</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
         </section>
     </main>
 
     <!-- Pie de página -->
     <footer>
-        <p>&copy; 2026 Refugio Animal — UTM | Todos los derechos reservados</p>
-        <p>Contacto: refugio@utm.edu.ec | Teléfono: (593) 99 877 5543</p>
+        <div class="container text-center">
+            <p class="mb-1">&copy; 2026 Refugio Animal — UTM | Todos los derechos reservados</p>
+            <p class="mb-0"><i class="bi bi-envelope"></i> Contacto: refugio@utm.edu.ec | <i class="bi bi-telephone"></i> Teléfono: (593) 99 877 5543</p>
+        </div>
     </footer>
+
+    <!-- Scripts de Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

@@ -1,0 +1,45 @@
+/* estilos.css — Personalización del sistema de rescates */
+
+/* Encabezado */
+header {
+    background: linear-gradient(135deg, #0d6efd 0%, #0099cc 100%);
+    color: white;
+    padding: 2rem 0;
+}
+
+/* Tarjetas — altura igual y transición suave */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Pie de página */
+footer {
+    background-color: #212529;
+    color: white;
+    padding: 2rem 0;
+    margin-top: 3rem;
+}
+
+/* Botones — ancho completo en móvil */
+@media (max-width: 575.98px) {
+    .btn {
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+    .d-flex.gap-2 {
+        flex-direction: column;
+    }
+    h1.display-5 {
+        font-size: 1.8rem;
+    }
+}
+
+/* Espaciado general */
+section {
+    scroll-margin-top: 1rem;
+}

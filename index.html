@@ -5,56 +5,118 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Sistema de Control de Rescate y Adopción Animal">
     <title>Inicio | Refugio Animal</title>
+
+    <!-- UI Kit: Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
     <!-- Encabezado -->
     <header>
-        <h1>Refugio Animal — UTM</h1>
-        <p>Sistema de Control de Rescate y Adopción</p>
+        <div class="container">
+            <h1 class="display-5"><i class="bi bi-heart-pulse"></i> Refugio Animal — UTM</h1>
+            <p class="lead">Sistema de Control de Rescate y Adopción</p>
+        </div>
     </header>
 
-    <!-- Navegación común -->
-    <nav>
-        <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="reportar.html">Reportar Rescate</a></li>
-            <li><a href="rescates.html">Casos Registrados</a></li>
-        </ul>
+    <!-- Navegación responsiva -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">🐾 Inicio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navegacion">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navegacion">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="reportar.html">Reportar Rescate</a></li>
+                    <li class="nav-item"><a class="nav-link" href="rescates.html">Casos Registrados</a></li>
+                </ul>
+            </div>
+        </div>
     </nav>
 
     <!-- Contenido principal -->
-    <main>
-        <section>
-            <h2>Bienvenidos al Sistema de Gestión de Rescates</h2>
-            <p>Plataforma oficial para registrar, dar seguimiento y gestionar los casos de animales rescatados y su proceso de adopción.</p>
+    <main class="container my-4">
+        <section class="mb-5 text-center">
+            <h2 class="text-primary mb-3">Bienvenidos al Sistema de Gestión de Rescates</h2>
+            <p class="lead">Plataforma oficial para registrar, dar seguimiento y gestionar los casos de animales rescatados y su proceso de adopción.</p>
         </section>
 
         <section>
-            <h3>Resumen del Refugio</h3>
-            <article>
-                <h4>Estado Actual</h4>
-                <ul>
-                    <li>Casos activos: 2</li>
-                    <li>Adopciones completadas: 0</li>
-                    <li>Voluntarios activos: 3</li>
-                </ul>
-            </article>
+            <h3 class="mb-4"><i class="bi bi-graph-up"></i> Resumen del Refugio</h3>
+            
+            <div class="row g-4">
+                <!-- Tarjeta 1 -->
+                <div class="col-md-4 col-sm-6">
+                    <article class="card h-100 shadow-sm border-primary">
+                        <div class="card-body text-center">
+                            <i class="bi bi-exclamation-triangle display-4 text-primary"></i>
+                            <h4 class="card-title mt-3">Casos Activos</h4>
+                            <p class="display-4 fw-bold">2</p>
+                        </div>
+                    </article>
+                </div>
 
-            <article>
-                <h4>¿Qué puedes hacer?</h4>
-                <ul>
-                    <li>Reportar un animal en situación de riesgo</li>
-                    <li>Consultar los casos registrados</li>
-                    <li>Conocer los animales disponibles para adopción</li>
-                </ul>
-            </article>
+                <!-- Tarjeta 2 -->
+                <div class="col-md-4 col-sm-6">
+                    <article class="card h-100 shadow-sm border-success">
+                        <div class="card-body text-center">
+                            <i class="bi bi-house-heart display-4 text-success"></i>
+                            <h4 class="card-title mt-3">Adopciones</h4>
+                            <p class="display-4 fw-bold">0</p>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Tarjeta 3 -->
+                <div class="col-md-4 col-sm-12">
+                    <article class="card h-100 shadow-sm border-warning">
+                        <div class="card-body text-center">
+                            <i class="bi bi-people display-4 text-warning"></i>
+                            <h4 class="card-title mt-3">Voluntarios</h4>
+                            <p class="display-4 fw-bold">3</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="row mt-5">
+                <div class="col-md-6">
+                    <article class="bg-light p-4 rounded shadow-sm h-100">
+                        <h4 class="text-secondary"><i class="bi bi-lightbulb"></i> ¿Qué puedes hacer?</h4>
+                        <ul class="list-unstyled mt-3">
+                            <li class="py-2"><i class="bi bi-check-circle text-success me-2"></i>Reportar un animal en situación de riesgo</li>
+                            <li class="py-2"><i class="bi bi-check-circle text-success me-2"></i>Consultar los casos registrados</li>
+                            <li class="py-2"><i class="bi bi-check-circle text-success me-2"></i>Conocer animales disponibles para adopción</li>
+                        </ul>
+                    </article>
+                </div>
+                <div class="col-md-6">
+                    <article class="bg-light p-4 rounded shadow-sm h-100">
+                        <h4 class="text-secondary"><i class="bi bi-info-circle"></i> Cómo funciona</h4>
+                        <p class="mt-3">Completa el formulario en "Reportar Rescate" con la mayor cantidad de detalles posible. Tu reporte será revisado por nuestro equipo y le daremos seguimiento.</p>
+                        <a href="reportar.html" class="btn btn-primary mt-2">Reportar Ahora →</a>
+                    </article>
+                </div>
+            </div>
         </section>
     </main>
 
     <!-- Pie de página -->
     <footer>
-        <p>&copy; 2026 Refugio Animal — UTM | Todos los derechos reservados</p>
-        <p>Contacto: refugio@utm.edu.ec | Teléfono: (593) 99 877 5543</p>
+        <div class="container text-center">
+            <p class="mb-1">&copy; 2026 Refugio Animal — UTM | Todos los derechos reservados</p>
+            <p class="mb-0"><i class="bi bi-envelope"></i> Contacto: refugio@utm.edu.ec | <i class="bi bi-telephone"></i> Teléfono: (593) 99 877 5543</p>
+        </div>
     </footer>
+
+    <!-- Scripts de Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
